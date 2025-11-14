@@ -1,0 +1,82 @@
+:root {
+  --base-color: #F4F4F4;
+  --secondary-color: #6943FF;
+  --input-color: #B295FF;
+  --text-primary: white;
+  --text-secondary: #353535;
+  --accent-color: #5A537B;
+}
+
+
+body{
+  background-color: var(--base-color);
+  margin: 0;
+  font-family: inter;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+header{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--secondary-color);
+  color: var(--text-primary);
+  padding: 30px;
+  margin-bottom: 40px;
+}
+
+#unit-input{
+  border: 1px solid var(--input-color);
+  background-color: transparent;
+  font-size: 58px;
+  border-radius: 5px;
+  text-align: center;
+  width: 70%;
+  padding: 10px 5px;
+  margin: 10px;
+  font-family: inter;
+  color: var(--base-color);
+  font-weight: 800;
+  transition: color 0.25s, background-color 0.25s;
+  cursor: text;
+}
+
+#unit-input::placeholder{
+  color: rgb(255, 255, 255,40%);
+  font-size: 45px;
+}
+#unit-input:hover{
+  border: 1px solid white;
+  background-color: rgb(255, 255, 255,10%);
+}
+#unit-input:hover::placeholder{
+  color: rgb(255, 255, 255,60%);
+}
+
+#convert-btn{
+  border: none;
+  background-color: var(--text-primary);
+  font-size: 24px;
+  font-family: inter;
+  padding: 15px 25px;
+  border-radius: 5px;
+  box-shadow: 0px 2px 0px var(--accent-color);
+  cursor: pointer;
+  transition: box-shadow 0.25s;
+}
+#convert-btn:hover{
+  box-shadow: 0px 2px 15px var(--accent-color);
+}
+
+.conversion-card{
+  background-color: var(--text-primary);
+  margin: 25px 50px;
+  padding: 10px 15px;
+}
+.conversion-card p{
+  color: var(--text-secondary);
+}
