@@ -47,7 +47,7 @@ header{
 
 #unit-input::placeholder{
   color: rgb(255, 255, 255,40%);
-  font-size: 45px;
+  font-size: 30px;
 }
 #unit-input:hover{
   border: 1px solid white;

@@ -22,6 +22,7 @@ function getInput() {
 function updateInfo() {
   convertLength(inputValue); 
   convertVolume(inputValue);
+  convertMass(inputValue);
 }
 
 function convertLength(num) {
@@ -43,5 +44,5 @@ function convertMass(num) {
   const kilograms = num / 2.205;
   const pounds = num * 2.205;
 
-  volumeInfo.innerText = `${num} kilograms = ${pounds.toFixed(3)} pounds | ${num} pounds = ${kilograms.toFixed(3)} kilograms`;
+  massInfo.innerText = `${num} kilograms = ${pounds.toFixed(3)} pounds | ${num} pounds = ${kilograms.toFixed(3)} kilograms`;
 }
